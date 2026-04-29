@@ -665,7 +665,8 @@ GAPLUG:
 	Health:
 		HP: 8000000
 	DetonateWeaponPower@SupportPowerIonCannon:
-		RequiresCondition: plug.ioncannona || plug.ioncannonb
+		#RequiresCondition: plug.ioncannona || plug.ioncannonb
+		Weapon: CNC3IonCannonSpawner
 	Exit@1:
 	ExitsDebugOverlay:
 	SupportPowerChargeBar:
